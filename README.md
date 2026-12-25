@@ -268,4 +268,8 @@ C++ | Java | Python
 |  |
 | ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
