@@ -70,6 +70,7 @@ C++ | Java | Python
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
@@ -87,6 +88,7 @@ C++ | Java | Python
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0049-group-anagrams) |
