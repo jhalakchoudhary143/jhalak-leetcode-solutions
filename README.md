@@ -72,6 +72,7 @@ C++ | Java | Python
 | ------- |
 | [0001-two-sum](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -104,6 +105,7 @@ C++ | Java | Python
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0148-sort-list](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0148-sort-list) |
 | [0268-missing-number](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0268-missing-number) |
@@ -144,6 +146,7 @@ C++ | Java | Python
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0015-3sum](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0148-sort-list](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0148-sort-list) |
