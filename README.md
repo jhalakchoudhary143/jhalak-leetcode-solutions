@@ -96,6 +96,7 @@ C++ | Java | Python
 | [0013-roman-to-integer](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0141-linked-list-cycle](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0205-isomorphic-strings](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
@@ -138,6 +139,7 @@ C++ | Java | Python
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [0141-linked-list-cycle](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0203-remove-linked-list-elements) |
 | [0328-odd-even-linked-list](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0328-odd-even-linked-list) |
@@ -149,6 +151,7 @@ C++ | Java | Python
 | [0015-3sum](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0344-reverse-string) |
@@ -291,4 +294,8 @@ C++ | Java | Python
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/jhalakchoudhary143/jhalak-leetcode-solutions/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
